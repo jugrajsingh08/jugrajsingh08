@@ -31,12 +31,14 @@ Building strong fundamentals, solving complex problems, and learning by creating
 [![LeetCode Stats](https://leetcard.jacoblin.cool/jugrajsingh08?theme=dark&font=Fira_Code&width=1000&height=520&ext=heatmap&border=0&radius=18&colors=07100e,101b1b,e5f5e9,bbf7d0,22c55e,4ade80,86efac,a3e635)](https://leetcode.com/u/jugrajsingh08/)
 
 ## GitHub activity
+
 | Stats | Top Languages |
 | :--- | :--- |
-| ![Stats](https://github-readme-stats.vercel.app/api?username=jugrajsingh08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9) | ![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=jugrajsingh08&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9) |
+| ![Stats](https://gitshine.com/api?username=jugrajsingh08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9) | ![Languages](https://gitshine.com/api/top-langs/?username=jugrajsingh08&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9) |
 
 ![Streak](https://streak-stats.demolab.com?user=jugrajsingh08&theme=dark&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E)
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true)
+
+![Activity](https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true)
 
 ## A little highlight
 - **Adobe University Hackathon 2026** — Advanced to Round 3 (Development Round).
