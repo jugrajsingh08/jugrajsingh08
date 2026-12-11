@@ -1,12 +1,259 @@
-<svg width="1200" height="170" viewBox="0 0 1200 170" fill="none" xmlns="http://www.w3.org/2000/svg">
-<rect width="1200" height="170" fill="#1c1c2a"/>
-<text x="20" y="20" fill="#d4a017" font-family="Fira Code, monospace" font-size="11" opacity="0.7">01001010 JAVA 01101001 DSA 01001100</text>
-<text x="20" y="38" fill="#7a8a4e" font-family="Fira Code, monospace" font-size="11" opacity="0.6">01000011 01010011 SPRING BOOT REACT MYSQL</text>
-<text x="20" y="56" fill="#d4a017" font-family="Fira Code, monospace" font-size="11" opacity="0.5">01001010 01000001 01010110 01000001 API REST</text>
-<text x="20" y="74" fill="#7a8a4e" font-family="Fira Code, monospace" font-size="11" opacity="0.6">01001110 01001111 01000100 01000101 GIT GITHUB</text>
-<text x="20" y="92" fill="#d4a017" font-family="Fira Code, monospace" font-size="11" opacity="0.4">01001000 01001001 01000011 01001110 01000011</text>
-<text x="20" y="110" fill="#7a8a4e" font-family="Fira Code, monospace" font-size="11" opacity="0.5">01000001 01001100 01000111 01001111 ALGORITHM DATA</text>
-<text x="20" y="128" fill="#d4a017" font-family="Fira Code, monospace" font-size="11" opacity="0.6">01000011 01001111 01000100 01000101 STRUCTURE</text>
-<text x="20" y="146" fill="#7a8a4e" font-family="Fira Code, monospace" font-size="11" opacity="0.4">01001100 01000101 01000101 01010100 CODE LEET</text>
-<text x="20" y="164" fill="#d4a017" font-family="Fira Code, monospace" font-size="11" opacity="0.5">01001101 01000110 01010011 ENGINEER</text>
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="170" viewBox="0 0 1200 170">
+
+  <!-- Background -->
+  <rect width="1200" height="170" rx="10" fill="#1c1c2a"/>
+
+  <!-- Background accents -->
+  <path d="M0 1 H1200" stroke="#d4a017" stroke-opacity=".45"/>
+  <path d="M0 169 H1200" stroke="#7a8a4e" stroke-opacity=".5"/>
+
+  <!-- Column 1 -->
+  <g transform="translate(25 0)">
+    <g opacity=".9" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#7aab72">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#c5e8a5">JAVA</tspan>
+        <tspan x="0" dy="18">SPRING</tspan>
+        <tspan x="0" dy="18">BACKEND</tspan>
+        <tspan x="0" dy="18">REST API</tspan>
+        <tspan x="0" dy="18">MYSQL</tspan>
+        <tspan x="0" dy="18">JPA</tspan>
+        <tspan x="0" dy="18">DEBUG</tspan>
+        <tspan x="0" dy="18">DEPLOY</tspan>
+        <tspan x="0" dy="18">GITHUB</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#c5e8a5">JAVA</tspan>
+        <tspan x="0" dy="18">SPRING</tspan>
+        <tspan x="0" dy="18">BACKEND</tspan>
+        <tspan x="0" dy="18">REST API</tspan>
+        <tspan x="0" dy="18">MYSQL</tspan>
+        <tspan x="0" dy="18">JPA</tspan>
+        <tspan x="0" dy="18">DEBUG</tspan>
+        <tspan x="0" dy="18">DEPLOY</tspan>
+        <tspan x="0" dy="18">GITHUB</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="8s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 2 -->
+  <g transform="translate(165 0)">
+    <g opacity=".8" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#c49a39">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#ffe49b">DSA</tspan>
+        <tspan x="0" dy="18">ARRAYS</tspan>
+        <tspan x="0" dy="18">TREES</tspan>
+        <tspan x="0" dy="18">GRAPHS</tspan>
+        <tspan x="0" dy="18">STACK</tspan>
+        <tspan x="0" dy="18">QUEUE</tspan>
+        <tspan x="0" dy="18">SEARCH</tspan>
+        <tspan x="0" dy="18">SOLVE</tspan>
+        <tspan x="0" dy="18">LEARN</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#ffe49b">DSA</tspan>
+        <tspan x="0" dy="18">ARRAYS</tspan>
+        <tspan x="0" dy="18">TREES</tspan>
+        <tspan x="0" dy="18">GRAPHS</tspan>
+        <tspan x="0" dy="18">STACK</tspan>
+        <tspan x="0" dy="18">QUEUE</tspan>
+        <tspan x="0" dy="18">SEARCH</tspan>
+        <tspan x="0" dy="18">SOLVE</tspan>
+        <tspan x="0" dy="18">LEARN</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="6s" begin="-2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 3 -->
+  <g transform="translate(305 0)">
+    <g opacity=".75" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#7aab72">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#c5e8a5">REACT</tspan>
+        <tspan x="0" dy="18">HTML</tspan>
+        <tspan x="0" dy="18">CSS</tspan>
+        <tspan x="0" dy="18">NODE</tspan>
+        <tspan x="0" dy="18">NPM</tspan>
+        <tspan x="0" dy="18">VITE</tspan>
+        <tspan x="0" dy="18">FRONTEND</tspan>
+        <tspan x="0" dy="18">COMPONENT</tspan>
+        <tspan x="0" dy="18">CREATE</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#c5e8a5">REACT</tspan>
+        <tspan x="0" dy="18">HTML</tspan>
+        <tspan x="0" dy="18">CSS</tspan>
+        <tspan x="0" dy="18">NODE</tspan>
+        <tspan x="0" dy="18">NPM</tspan>
+        <tspan x="0" dy="18">VITE</tspan>
+        <tspan x="0" dy="18">FRONTEND</tspan>
+        <tspan x="0" dy="18">COMPONENT</tspan>
+        <tspan x="0" dy="18">CREATE</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="9s" begin="-4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 4 -->
+  <g transform="translate(445 0)">
+    <g opacity=".85" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#c49a39">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#ffe49b">GITHUB</tspan>
+        <tspan x="0" dy="18">COMMIT</tspan>
+        <tspan x="0" dy="18">BRANCH</tspan>
+        <tspan x="0" dy="18">MERGE</tspan>
+        <tspan x="0" dy="18">PULL</tspan>
+        <tspan x="0" dy="18">REVIEW</tspan>
+        <tspan x="0" dy="18">RELEASE</tspan>
+        <tspan x="0" dy="18">VERSION</tspan>
+        <tspan x="0" dy="18">SHIP</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#ffe49b">GITHUB</tspan>
+        <tspan x="0" dy="18">COMMIT</tspan>
+        <tspan x="0" dy="18">BRANCH</tspan>
+        <tspan x="0" dy="18">MERGE</tspan>
+        <tspan x="0" dy="18">PULL</tspan>
+        <tspan x="0" dy="18">REVIEW</tspan>
+        <tspan x="0" dy="18">RELEASE</tspan>
+        <tspan x="0" dy="18">VERSION</tspan>
+        <tspan x="0" dy="18">SHIP</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="7s" begin="-1s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 5 -->
+  <g transform="translate(585 0)">
+    <g opacity=".8" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#7aab72">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#c5e8a5">MYSQL</tspan>
+        <tspan x="0" dy="18">DATABASE</tspan>
+        <tspan x="0" dy="18">SQL</tspan>
+        <tspan x="0" dy="18">JDBC</tspan>
+        <tspan x="0" dy="18">JPA</tspan>
+        <tspan x="0" dy="18">HIBERNATE</tspan>
+        <tspan x="0" dy="18">QUERY</tspan>
+        <tspan x="0" dy="18">SERVER</tspan>
+        <tspan x="0" dy="18">CLIENT</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#c5e8a5">MYSQL</tspan>
+        <tspan x="0" dy="18">DATABASE</tspan>
+        <tspan x="0" dy="18">SQL</tspan>
+        <tspan x="0" dy="18">JDBC</tspan>
+        <tspan x="0" dy="18">JPA</tspan>
+        <tspan x="0" dy="18">HIBERNATE</tspan>
+        <tspan x="0" dy="18">QUERY</tspan>
+        <tspan x="0" dy="18">SERVER</tspan>
+        <tspan x="0" dy="18">CLIENT</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="5.5s" begin="-3s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 6 -->
+  <g transform="translate(725 0)">
+    <g opacity=".75" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#c49a39">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#ffe49b">LEETCODE</tspan>
+        <tspan x="0" dy="18">BINARY</tspan>
+        <tspan x="0" dy="18">SORTING</tspan>
+        <tspan x="0" dy="18">HASHMAP</tspan>
+        <tspan x="0" dy="18">RECURSION</tspan>
+        <tspan x="0" dy="18">DP</tspan>
+        <tspan x="0" dy="18">GREEDY</tspan>
+        <tspan x="0" dy="18">OPTIMIZE</tspan>
+        <tspan x="0" dy="18">PRACTICE</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#ffe49b">LEETCODE</tspan>
+        <tspan x="0" dy="18">BINARY</tspan>
+        <tspan x="0" dy="18">SORTING</tspan>
+        <tspan x="0" dy="18">HASHMAP</tspan>
+        <tspan x="0" dy="18">RECURSION</tspan>
+        <tspan x="0" dy="18">DP</tspan>
+        <tspan x="0" dy="18">GREEDY</tspan>
+        <tspan x="0" dy="18">OPTIMIZE</tspan>
+        <tspan x="0" dy="18">PRACTICE</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="8.5s" begin="-5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 7 -->
+  <g transform="translate(865 0)">
+    <g opacity=".85" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#7aab72">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#c5e8a5">DOCKER</tspan>
+        <tspan x="0" dy="18">LINUX</tspan>
+        <tspan x="0" dy="18">MAVEN</tspan>
+        <tspan x="0" dy="18">GIT</tspan>
+        <tspan x="0" dy="18">TESTING</tspan>
+        <tspan x="0" dy="18">BUILD</tspan>
+        <tspan x="0" dy="18">DEPLOY</tspan>
+        <tspan x="0" dy="18">CLOUD</tspan>
+        <tspan x="0" dy="18">SYSTEM</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#c5e8a5">DOCKER</tspan>
+        <tspan x="0" dy="18">LINUX</tspan>
+        <tspan x="0" dy="18">MAVEN</tspan>
+        <tspan x="0" dy="18">GIT</tspan>
+        <tspan x="0" dy="18">TESTING</tspan>
+        <tspan x="0" dy="18">BUILD</tspan>
+        <tspan x="0" dy="18">DEPLOY</tspan>
+        <tspan x="0" dy="18">CLOUD</tspan>
+        <tspan x="0" dy="18">SYSTEM</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="6.5s" begin="-2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Column 8 -->
+  <g transform="translate(1005 0)">
+    <g opacity=".8" font-family="monospace" font-size="11"
+       font-weight="bold" fill="#c49a39">
+      <text y="-170">
+        <tspan x="0" dy="18" fill="#ffe49b">ENGINEER</tspan>
+        <tspan x="0" dy="18">DESIGN</tspan>
+        <tspan x="0" dy="18">CREATE</tspan>
+        <tspan x="0" dy="18">SOLVE</tspan>
+        <tspan x="0" dy="18">LEARN</tspan>
+        <tspan x="0" dy="18">IMPROVE</tspan>
+        <tspan x="0" dy="18">INNOVATE</tspan>
+        <tspan x="0" dy="18">PROJECT</tspan>
+        <tspan x="0" dy="18">GROW</tspan>
+      </text>
+      <text y="0">
+        <tspan x="0" dy="18" fill="#ffe49b">ENGINEER</tspan>
+        <tspan x="0" dy="18">DESIGN</tspan>
+        <tspan x="0" dy="18">CREATE</tspan>
+        <tspan x="0" dy="18">SOLVE</tspan>
+        <tspan x="0" dy="18">LEARN</tspan>
+        <tspan x="0" dy="18">IMPROVE</tspan>
+        <tspan x="0" dy="18">INNOVATE</tspan>
+        <tspan x="0" dy="18">PROJECT</tspan>
+        <tspan x="0" dy="18">GROW</tspan>
+      </text>
+      <animateTransform attributeName="transform" type="translate"
+        values="0 0;0 170" dur="9s" begin="-4s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
 </svg>
