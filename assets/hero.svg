@@ -1,20 +1,16 @@
-<svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="300" fill="#0d1117"/>
-  <defs>
-    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
-      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#22c55e" stroke-width="0.5" stroke-opacity="0.1"/>
-    </pattern>
-  </defs>
-  <rect width="1200" height="300" fill="url(#grid)" />
-  <rect x="50" y="50" width="1100" height="200" rx="10" stroke="#22c55e" stroke-width="1" stroke-opacity="0.2"/>
-  
-  <text x="70" y="85" fill="#22c55e" font-family="Fira Code, monospace" font-size="12" letter-spacing="2">DEVELOPER PROFILE</text>
-  
-  <text x="70" y="160" fill="#e6edf3" font-family="Arial, sans-serif" font-weight="bold" font-size="64">JUGRAJ SINGH</text>
-  <text x="70" y="200" fill="#22c55e" font-family="Fira Code, monospace" font-size="24" font-weight="500">JAVA • DSA • SOFTWARE ENGINEERING</text>
-  
-  <text x="70" y="240" fill="#8b949e" font-family="Arial, sans-serif" font-size="16">Computer Science Engineering Student @ CHITKARA UNIVERSITY | B.E. CSE | 2024–2028</text>
-  
-  <path d="M1100 100 L1130 130 L1100 160 L1070 130 Z" stroke="#22c55e" stroke-width="3" fill="none"/>
-  <text x="1092" y="140" fill="#22c55e" font-family="Arial, sans-serif" font-weight="bold" font-size="24">J</text>
-</svg>
+&lt;svg width="1200" height="300" viewBox="0 0 1200 300" fill="none" xmlns="http://www.w3.org/2000/svg"&gt;
+&lt;defs&gt;
+&lt;pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"&gt;
+&lt;path d="M 40 0 L 0 0 0 40" fill="none" stroke="#7a8a4e" stroke-width="0.5" stroke-opacity="0.1"/&gt;
+&lt;/pattern&gt;
+&lt;/defs&gt;
+&lt;rect width="1200" height="300" fill="#1c1c2a" rx="10"/&gt;
+&lt;rect width="1200" height="300" fill="url(#grid)" rx="10"/&gt;
+&lt;rect x="50" y="50" width="1100" height="200" rx="10" stroke="#d4a017" stroke-width="1" stroke-opacity="0.2"/&gt;
+&lt;text x="70" y="85" fill="#d4a017" font-family="Fira Code, monospace" font-size="12" letter-spacing="2"&gt;DEVELOPER PROFILE&lt;/text&gt;
+&lt;text x="70" y="160" fill="#f5f0e8" font-family="Arial, sans-serif" font-weight="bold" font-size="64"&gt;JUGRAJ SINGH&lt;/text&gt;
+&lt;text x="70" y="200" fill="#d4a017" font-family="Fira Code, monospace" font-size="24" font-weight="500"&gt;JAVA • DSA • SOFTWARE ENGINEERING&lt;/text&gt;
+&lt;text x="70" y="240" fill="#8b949e" font-family="Arial, sans-serif"&gt;Computer Science Engineering | Chitkara University | 2024–2028&lt;/text&gt;
+&lt;path d="M1100 100 L1130 130 L1100 160 L1070 130 Z" stroke="#7a8a4e" stroke-width="3" fill="none"/&gt;
+&lt;text x="1092" y="140" fill="#7a8a4e" font-family="Arial, sans-serif" font-weight="bold" font-size="24"&gt;j&lt;/text&gt;
+&lt;/svg&gt;
