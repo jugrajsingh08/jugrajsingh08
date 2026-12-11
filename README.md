@@ -2,7 +2,7 @@
 
 ![Hero](https://raw.githubusercontent.com/jugrajsingh08/jugrajsingh08/main/assets/hero.svg)
 
-# Jugraj Singh
+## About Me
 ### Computer Science Engineering Student | Java | DSA | Software Engineering
 
 Building strong fundamentals, solving complex problems, and learning by creating practical software.
