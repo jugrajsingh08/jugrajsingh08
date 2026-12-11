@@ -12,5 +12,10 @@
 <text x="70" y="200" fill="#d4a017" font-family="Fira Code, monospace" font-size="24" font-weight="500">JAVA • DSA • SOFTWARE ENGINEERING</text>
 <text x="70" y="240" fill="#8b949e" font-family="Arial, sans-serif">Computer Science Engineering | Chitkara University | 2024–2028</text>
 <path d="M1100 100 L1130 130 L1100 160 L1070 130 Z" stroke="#7a8a4e" stroke-width="3" fill="none"/>
-<text x="1092" y="140" fill="#7a8a4e" font-family="Arial, sans-serif" font-weight="bold" font-size="24">j</text>
-</svg>
+<text x="1100" y="137"
+      text-anchor="middle"
+      fill="#7a8a4e"
+      font-family="Arial, sans-serif"
+      font-weight="bold"
+      font-size="17"
+      letter-spacing="1">JS</text></svg>
