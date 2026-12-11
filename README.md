@@ -7,7 +7,7 @@
 
 Building strong fundamentals, solving complex problems, and learning by creating practical software.
 
-![Matrix Rain](https://raw.githubusercontent.com/jugrajsingh08/jugrajsingh08/main/assets/matrix-rain.svg)
+![Matrix Rain](https://raw.githubusercontent.com/jugrajsingh08/jugrajsingh08/main/assets/matrix-rain.svg?v=928fe0e698bcd8a5)
 
 ## Inside my terminal
 ![Terminal](https://raw.githubusercontent.com/jugrajsingh08/jugrajsingh08/main/assets/terminal.svg)
