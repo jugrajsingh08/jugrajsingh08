@@ -40,9 +40,6 @@ Building strong fundamentals, solving complex problems, and learning by creating
 
 ![Activity](https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true)
 
-## A little highlight
-- **Adobe University Hackathon 2026** — Advanced to Round 3 (Development Round).
-
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jugrajsingh08/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-Profile-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/u/jugrajsingh08/)
