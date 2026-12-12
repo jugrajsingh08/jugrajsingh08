@@ -30,13 +30,22 @@ Building strong fundamentals, solving complex problems, and learning by creating
 ## Problem solving
 [![LeetCode Stats](https://leetcard.jacoblin.cool/jugrajsingh08?theme=dark&font=Fira_Code&width=1000&height=520&ext=heatmap&border=0&radius=18&colors=07100e,101b1b,e5f5e9,bbf7d0,22c55e,4ade80,86efac,a3e635)](https://leetcode.com/u/jugrajsingh08/)
 
-## GitHub activity
+<h2 align="center">GitHub activity</h2>
 
-| Stats | Top Languages |
-| :--- | :--- |
-| ![Stats](https://gitshine.com/api?username=jugrajsingh08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9) | ![Languages](https://gitshine.com/api/top-langs/?username=jugrajsingh08&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9) |
+<table align="center">
+  <tr>
+    <th>Stats</th>
+    <th>Top Languages</th>
+  </tr>
+  <tr>
+    <td><img src="https://gitshine.com/api?username=jugrajsingh08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9" alt="GitHub stats" /></td>
+    <td><img src="https://gitshine.com/api/top-langs/?username=jugrajsingh08&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9" alt="Top languages" /></td>
+  </tr>
+</table>
 
-![GitHub Activity](https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true)
+<p align="center">
+  <img src="https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true" alt="Live GitHub contribution graph" width="850" />
+</p>
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jugrajsingh08/)
