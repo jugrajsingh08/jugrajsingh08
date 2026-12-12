@@ -36,9 +36,7 @@ Building strong fundamentals, solving complex problems, and learning by creating
 | :--- | :--- |
 | ![Stats](https://gitshine.com/api?username=jugrajsingh08&show_icons=true&hide_border=true&bg_color=0d1117&title_color=22c55e&icon_color=22c55e&text_color=c9d1d9) | ![Languages](https://gitshine.com/api/top-langs/?username=jugrajsingh08&layout=compact&hide_border=true&bg_color=0d1117&title_color=22c55e&text_color=c9d1d9) |
 
-<p align="center"><img src="https://streak-stats.demolab.com?user=jugrajsingh08&theme=dark&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E" width="72%" /></p>
-
-<p align="center"><img src="https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true" width="82%" /></p>
+![GitHub Activity](https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true)
 
 ## Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jugrajsingh08/)
