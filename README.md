@@ -25,6 +25,7 @@ Building strong fundamentals, solving complex problems, and learning by creating
 | :--- | :--- | :--- |
 | [Second Brain](https://github.com/jugrajsingh08/second-brain) | Personal knowledge management application/backend | Spring Boot, JPA, MySQL |
 | [Media Metrics](https://github.com/jugrajsingh08/media-metrics) | Campaign analytics dashboard | React, Node.js, SQLite |
+| [Job Portal & ATS](https://github.com/AdityaSohal/job-portal-ats) | Team project; contributed query sanitization, input validation, regression tests and backend CI | React, Node.js, Express, MongoDB |
 | [LeetCode](https://github.com/jugrajsingh08/LeetCode) | Java problem-solving practice | Java, DSA |
 
 ## Problem solving
