@@ -39,7 +39,7 @@ Building strong fundamentals, solving complex problems, and learning by creating
 ![Streak](https://streak-stats.demolab.com?user=jugrajsingh08&theme=dark&hide_border=true&background=0D1117&ring=22C55E&fire=22C55E&currStreakLabel=22C55E)
 
 <div align="center">
-  <img src="https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true" width="96%" />
+  <img src="https://gitshine.com/graph?username=jugrajsingh08&bg_color=0d1117&color=c9d1d9&line=22c55e&point=ffffff&area=true&hide_border=true" width="96%" style="margin-left: -15px;" />
 </div>
 
 ## Connect
