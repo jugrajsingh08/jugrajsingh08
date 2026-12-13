@@ -31,7 +31,7 @@ Building strong fundamentals, solving complex problems, and learning by creating
 
 ## Problem solving
 
-**LeetCode:** 300+ problems solved · 250+ day daily-practice streak.
+**LeetCode:** 250+ problems solved · 250+ day daily-practice streak.
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/jugrajsingh08?theme=dark&font=Fira_Code&width=1000&height=520&ext=heatmap&border=0&radius=18&colors=07100e,101b1b,e5f5e9,bbf7d0,22c55e,4ade80,86efac,a3e635)](https://leetcode.com/u/jugrajsingh08/)
 
