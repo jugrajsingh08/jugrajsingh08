@@ -5,7 +5,24 @@
 ## About Me
 ### Computer Science Engineering Student | Java | DSA | Software Engineering
 
-Building strong fundamentals, solving complex problems, and learning by creating practical software.
+I build web applications with Java, Spring Boot, TypeScript and React. My recent projects cover inventory management, searchable notes and campaign analytics.
+
+## Selected work
+
+### Stockroom AI
+
+An inventory dashboard for a Nike sample catalog. Staff can import Excel files, track low stock and review proposed changes. Agents can query the same records through authenticated JSON endpoints and an MCP server.
+
+**TypeScript · React · Express · PostgreSQL · Gemini · MCP**
+
+[Live demo](https://stockroom-iv6i.onrender.com/) · [GitHub](https://github.com/jugrajsingh08/stockroom-ai) · [Five-minute walkthrough](https://github.com/jugrajsingh08/stockroom-ai/releases/tag/assessment-demo) · [API reference](https://stockroom-iv6i.onrender.com/openapi.json)
+
+| Project | What it does | Links |
+| --- | --- | --- |
+| **Second Brain** | Organize and search notes by tag with React, Spring Boot and JPA. | [Live demo](https://second-brain-uday-e0e2.vercel.app/) · [GitHub](https://github.com/jugrajsingh08/second-brain) |
+| **Media Metrics** | Import campaign CSVs and compare click-through rates and cost per click with React, Node.js and SQLite. | [Live demo](https://media-metrics.onrender.com/) · [GitHub](https://github.com/jugrajsingh08/media-metrics) |
+| **Portfolio** | Browse my projects, skills and contact information. | [Live site](https://jugrajsingh08.github.io/Portfolio/) · [GitHub](https://github.com/jugrajsingh08/Portfolio) |
+| **LeetCode** | Practice algorithms and data structures in Java. | [Profile](https://leetcode.com/u/jugrajsingh08/) · [GitHub](https://github.com/jugrajsingh08/LeetCode) |
 
 ![Matrix Rain](https://raw.githubusercontent.com/jugrajsingh08/jugrajsingh08/main/assets/matrix-rain.svg?v=928fe0e698bcd8a5)
 
@@ -20,18 +37,9 @@ Building strong fundamentals, solving complex problems, and learning by creating
 - **Java, OOP, and Core CS** — strengthening software engineering pillars.
 - **Spring Boot, REST APIs & MySQL** — currently learning backend development.
 
-## Selected work
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| [Second Brain](https://github.com/jugrajsingh08/second-brain) | Personal knowledge management application/backend | Spring Boot, JPA, MySQL |
-| [Media Metrics](https://github.com/jugrajsingh08/media-metrics) | Campaign analytics dashboard | React, Node.js, SQLite |
-| [Job Portal & ATS](https://github.com/AdityaSohal/job-portal-ats) | Team project; contributed query sanitization, input validation, regression tests and backend CI | React, Node.js, Express, MongoDB |
-| [Portfolio](https://github.com/jugrajsingh08/Portfolio) | Responsive personal portfolio website | HTML, CSS, JavaScript |
-| [LeetCode](https://github.com/jugrajsingh08/LeetCode) | Java problem-solving practice | Java, DSA |
-
 ## Problem solving
 
-**LeetCode:** 250+ problems solved · 250+ day daily-practice streak.
+**LeetCode:** 300+ problems solved · 250+ day daily-practice streak.
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/jugrajsingh08?theme=dark&font=Fira_Code&width=1000&height=520&ext=heatmap&border=0&radius=18&colors=07100e,101b1b,e5f5e9,bbf7d0,22c55e,4ade80,86efac,a3e635)](https://leetcode.com/u/jugrajsingh08/)
 
